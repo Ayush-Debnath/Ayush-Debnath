@@ -162,36 +162,30 @@ Currently exploring how to build scalable, reliable and production-ready AI syst
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
+
 ## 📡 LIVE SYSTEM STATISTICS
 
 <div align="center">
 
-### ⚡ GitHub Performance
+### ⚡ GitHub Analytics
 
-<table>
-<tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Ayush-Debnath&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=A78BFA&text_color=C9D1D9&include_all_commits=true" width="100%" alt="GitHub statistics"/>
-</td>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-Debnath&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&langs_count=8" width="100%" alt="Most used programming languages"/>
-</td>
-</tr>
-</table>
+<img src="./images/userstats.svg" width="100%" alt="Ayush's GitHub statistics and animated language distribution"/>
 
 ### 🔥 Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=Ayush-Debnath&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=A78BFA&fire=7DD3FC&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=8B949E" width="75%" alt="GitHub contribution streak and longest streak"/>
+<img src="https://streak-stats.demolab.com?user=Ayush-Debnath&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=A78BFA&fire=7DD3FC&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=8B949E" width="85%" alt="GitHub current and longest contribution streak"/>
 
-### 🌠 Contribution Galaxy
+### 🌌 Contribution Galaxy
 
 <img src="https://raw.githubusercontent.com/Ayush-Debnath/Ayush-Debnath/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
 
-### 📈 Activity Graph
+### 📈 Animated Activity Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush-Debnath&bg_color=0D1117&color=7DD3FC&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
 
 </div>
+
 
 ---
 
