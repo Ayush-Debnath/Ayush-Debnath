@@ -1,172 +1,158 @@
 
+<!-- ==================== HERO ==================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:080B1E,25:17143B,55:39276D,80:245D80,100:080B1E&text=AYUSH%20DEBNATH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=An%20Explorer%20of%20Data%20%26%20Intelligence&descSize=17&descColor=C8C2FF&descAlignY=59&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090B1A,35:21104A,70:123B68,100:090B1A&text=AYUSH%20DEBNATH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DATA%20SCIENCE%20%7C%20AI%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=60&descColor=9BE7FF" width="100%" alt="Ayush Debnath header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=900&color=B9A5FF&center=true&vCenter=true&width=700&lines=Data+Scientist+in+the+Making+%E2%9C%A6;Machine+Learning+%7C+Generative+AI;Building+Intelligent+Systems+%E2%9C%A8;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+<!-- <h1>Ayush Debnath</h1> -->
 
-<br/>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=7DD3FC&center=true&vCenter=true&width=650&lines=Computer+Science+Engineer;Data+Science+%7C+Machine+Learning;Building+AI-powered+solutions;Turning+data+into+intelligence" alt="Animated introduction"/>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=Ayush-Debnath&label=VISITORS&color=8B78D8&style=for-the-badge"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/ayush-debnath-4aa804353/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-9B8CFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:debnathayush48@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-8B9EFF?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p>
+  <a href="https://github.com/Ayush-Debnath">
+    <img src="https://img.shields.io/badge/GitHub-Ayush--Debnath-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Ayush-Debnath&style=for-the-badge&color=7C3AED&label=PROFILE+VISITORS"/>
+</p>
 
 </div>
 
 ---
 
-<div align="center">
+<!-- ==================== ABOUT ==================== -->
 
-## ✦ THE PERSON BEHIND THE CODE ✦
+## 🌌 About Me
 
-*Curiosity is the beginning of every great creation.*
+I'm a Computer Science Engineering graduate interested in building intelligent systems that turn complex data into useful insights.
 
-</div>
+My interests lie at the intersection of:
 
-I'm **Ayush Debnath**, a Computer Science Engineering graduate interested in the intersection of Data Science, Machine Learning, and Artificial Intelligence.
+- **Data Science:** Data analysis, statistics, predictive modelling and forecasting.
+- **Machine Learning:** Model development, evaluation and deployment.
+- **Generative AI:** LLMs, Retrieval-Augmented Generation and NLP.
+- **Data Engineering:** ETL pipelines, PySpark and data processing.
 
-From researching environmental datasets at IIT Roorkee to engineering predictive models and RAG-powered applications, I enjoy transforming complex ideas into practical solutions.
+I've worked on research and practical projects, including data analytics at **IIT Roorkee**, predictive modelling, NLP and RAG-based applications.
 
-```python
-class Ayush:
-    def __init__(self):
-        self.education = "Computer Science Engineering"
-        self.experience = "IIT Roorkee Research Intern"
-        self.interests = [
-            "Data Science",
-            "Machine Learning",
-            "Generative AI",
-            "Data Engineering"
-        ]
-        self.mindset = "Always learning. Always building."
-
-    def ambition(self):
-        return "Build technology that matters."
-
-
-me = Ayush()
-```
+Currently exploring how to build scalable, reliable and production-ready AI systems.
 
 ---
 
-<div align="center">
+<!-- ==================== NEURAL NETWORK ==================== -->
 
-## 🌌 MY TECHNOLOGY UNIVERSE
-
-*The tools I use to turn imagination into engineering.*
-
-</div>
+## 🧠 Inside My Digital Lab
 
 <div align="center">
 
-### ◈ Programming
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark"/>
-
-### ◈ Data Analytics & Engineering
-
-<img src="https://img.shields.io/badge/Pandas-17152F?style=for-the-badge&logo=pandas&logoColor=A99BFF"/>
-<img src="https://img.shields.io/badge/NumPy-17152F?style=for-the-badge&logo=numpy&logoColor=8AB4F8"/>
-<img src="https://img.shields.io/badge/PySpark-17152F?style=for-the-badge&logo=apachespark&logoColor=FFB86B"/>
-<img src="https://img.shields.io/badge/PostgreSQL-17152F?style=for-the-badge&logo=postgresql&logoColor=8AB4F8"/>
-<img src="https://img.shields.io/badge/PowerBI-17152F?style=for-the-badge&logo=powerbi&logoColor=FFE082"/>
-
-### ◈ Artificial Intelligence
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark"/>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-17152F?style=for-the-badge&logo=scikitlearn&logoColor=F9A66C"/>
-<img src="https://img.shields.io/badge/XGBoost-17152F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangChain-17152F?style=for-the-badge&logo=langchain&logoColor=8DE0C1"/>
-<img src="https://img.shields.io/badge/Qdrant-17152F?style=for-the-badge&logoColor=FF8DA1"/>
-
-### ◈ Development & MLOps
-
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,vscode&theme=dark"/>
-
-<img src="https://img.shields.io/badge/MLflow-17152F?style=for-the-badge&logo=mlflow&logoColor=8AB4F8"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-17152F?style=for-the-badge&logo=githubactions&logoColor=8AB4F8"/>
+<img src="https://raw.githubusercontent.com/Ayush-Debnath/Ayush-Debnath/main/assets/neural-network.svg" width="100%" alt="Animated galaxy and neural network"/>
 
 </div>
 
 ---
 
+<!-- ==================== TECH STACK ==================== -->
+
+## ⚙️ Technology Arsenal
+
 <div align="center">
 
-## 🚀 EXPEDITIONS & EXPERIMENTS
+### Programming & Data
 
-*Every project is a new world to explore.*
+<img src="https://skillicons.dev/icons?i=python,cpp,java,postgres,mysql,html,css&theme=dark" />
+
+### Data Science & Machine Learning
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-189B57?style=for-the-badge"/>
+
+### AI, NLP & Generative AI
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Transformers-FFB000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+
+### Engineering & Deployment
+
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,vscode&theme=dark" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
 
 </div>
+
+---
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🌠 RetailPulse AI</h3>
-<p align="center"><i>Predicting what comes next.</i></p>
+### 🔮 RetailPulse AI
 
-- 1M+ retail records processed.
-- PySpark ETL architecture.
-- XGBoost, SARIMA & LSTM.
-- Automated API deployment.
+**Retail Analytics & Forecasting**
 
-<p align="center">
-<code>Python</code> <code>PySpark</code> <code>MLflow</code>
-</p>
+- Processed 1M+ retail records.
+- Built PySpark ETL pipelines.
+- Developed sales forecasting models.
+- Integrated FastAPI and Docker.
+
+`PySpark` `XGBoost` `SARIMA` `LSTM`
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🧠 Cortex AI</h3>
-<p align="center"><i>Making knowledge intelligent.</i></p>
+### 🧬 Cortex AI
 
-- 50K+ document chunks.
-- 85%+ retrieval precision@5.
-- Semantic search with Qdrant.
-- RAG-based NLP architecture.
+**Intelligent RAG & NLP System**
 
-<p align="center">
-<code>PyTorch</code> <code>LangChain</code> <code>RAG</code>
-</p>
+- Processed 50K+ text chunks.
+- Built semantic retrieval using Qdrant.
+- Developed NLP classification models.
+- Implemented RAG evaluation.
+
+`PyTorch` `Qdrant` `RAG` `FastAPI`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">💳 Credit Risk Prediction</h3>
-<p align="center"><i>Finding patterns in financial risk.</i></p>
+### 🏦 Credit Risk Prediction
 
-- 2.6M loan records.
-- 0.71 ROC-AUC.
-- 0.30 KS statistic.
-- FastAPI inference.
+**Machine Learning for Finance**
 
-<p align="center">
-<code>Python</code> <code>SQL</code> <code>XGBoost</code>
-</p>
+- Analysed 2.6M loan records.
+- Benchmarked multiple ML models.
+- Achieved 0.71 ROC-AUC.
+- Built an inference application.
+
+`Python` `SQL` `XGBoost` `MLflow`
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🔬 IIT Roorkee Research</h3>
-<p align="center"><i>Turning environmental data into insights.</i></p>
+### 🌍 Environmental Data Analytics
 
-- 10K+ records processed.
-- ETL and data cleaning.
-- Statistical analysis.
-- 30% reporting efficiency improvement.
+**Research Internship — IIT Roorkee**
 
-<p align="center">
-<code>Python</code> <code>Pandas</code> <code>Statistics</code>
-</p>
+- Analysed environmental datasets.
+- Built Python data processing pipelines.
+- Created analytical visualisations.
+- Applied statistical analysis.
+
+`Python` `Pandas` `Matplotlib` `Seaborn`
 
 </td>
 </tr>
@@ -174,62 +160,59 @@ me = Ayush()
 
 ---
 
-<div align="center">
-
-## ✧ THE CONTRIBUTION CONSTELLATION ✧
-
-*Every commit leaves a trace.*
-
-<img src="https://raw.githubusercontent.com/Ayush-Debnath/Ayush-Debnath/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
-
-</div>
-
----
-
-<div align="center">
+<!-- ==================== GITHUB STATISTICS ==================== -->
 
 ## 📡 LIVE SYSTEM STATISTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ayush-Debnath&show_icons=true&hide_border=true&bg_color=0D0B20&title_color=B9A5FF&text_color=D8D5F2&icon_color=8BCEFF&rank_icon=github"/>
+<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-Debnath&layout=compact&hide_border=true&bg_color=0D0B20&title_color=B9A5FF&text_color=D8D5F2"/>
+### ⚡ GitHub Performance
 
-<br/><br/>
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Ayush-Debnath&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=A78BFA&text_color=C9D1D9&include_all_commits=true" width="100%" alt="GitHub statistics"/>
+</td>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-Debnath&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9D1D9&langs_count=8" width="100%" alt="Most used programming languages"/>
+</td>
+</tr>
+</table>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Ayush-Debnath&hide_border=true&background=0D0B20&ring=B9A5FF&fire=FFB86B&currStreakLabel=B9A5FF&sideLabels=D8D5F2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B88AA"/>
+### 🔥 Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=Ayush-Debnath&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=A78BFA&fire=7DD3FC&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=8B949E" width="75%" alt="GitHub contribution streak and longest streak"/>
+
+### 🌠 Contribution Galaxy
+
+<img src="https://raw.githubusercontent.com/Ayush-Debnath/Ayush-Debnath/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+
+### 📈 Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush-Debnath&bg_color=0D1117&color=7DD3FC&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
 ---
 
+<!-- ==================== CONNECT ==================== -->
+
+## 🌐 Let's Connect
+
 <div align="center">
 
-## 🌙 BEYOND THE HORIZON
-
-**Currently exploring**
-
-`Advanced ML` · `LLMs` · `RAG Systems` · `MLOps` · `Data Engineering`
-
-<br/>
-
-*The universe is full of patterns. I just happen to enjoy finding them.*
-
-<br/>
-
-### ✦ LET'S BUILD SOMETHING EXTRAORDINARY ✦
-
-<a href="mailto:debnathayush48@gmail.com">
-<img src="https://img.shields.io/badge/INITIATE%20CONNECTION-A99BFF?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://github.com/Ayush-Debnath">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/ayush-debnath-4aa804353/">
-<img src="https://img.shields.io/badge/LINKEDIN-8B9EFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <br/><br/>
 
-<sub>Designed with curiosity. Built with code. Powered by imagination.</sub>
+*"The universe is made of data. I'm just learning how to make sense of it."*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:080B1E,30:17143B,65:39276D,100:245D80&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:090B1A,50:21104A,100:123B68" width="100%"/>
 
 </div>
