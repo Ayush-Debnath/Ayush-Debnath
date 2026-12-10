@@ -1,0 +1,84 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+  <defs>
+    <radialGradient id="bg">
+      <stop offset="0%" stop-color="#171044"/>
+      <stop offset="100%" stop-color="#080B18"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="330" rx="18" fill="url(#bg)"/>
+
+  <!-- Stars -->
+  <g fill="#DDEBFF">
+    <circle cx="60" cy="40" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="90" r="1.2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="340" cy="35" r="1.4"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="510" cy="75" r="1.2"><animate attributeName="opacity" values="1;.3;1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="710" cy="30" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="90" r="1.3"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="260" r="1.4"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="130" cy="260" r="1.2"><animate attributeName="opacity" values="1;.2;1" dur="3.7s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Neural network connections -->
+  <g stroke="url(#line)" stroke-width="1.5" opacity=".65" fill="none">
+    <path d="M120 165 L300 90 L470 165 L650 90 L850 165"/>
+    <path d="M120 165 L300 240 L470 165 L650 240 L850 165"/>
+    <path d="M300 90 L300 240 M650 90 L650 240"/>
+    <path d="M120 165 L470 165 L850 165"/>
+    <path d="M300 90 L650 240 M300 240 L650 90"/>
+    <path d="M470 165 L650 90 M470 165 L650 240"/>
+  </g>
+
+  <!-- Animated signal pulses -->
+  <g fill="#7DD3FC" filter="url(#glow)">
+    <circle r="4">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M120 165 L300 90 L470 165 L650 90 L850 165"/>
+    </circle>
+    <circle r="4">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M120 165 L300 240 L470 165 L650 240 L850 165"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M300 90 L470 165 L650 240"/>
+    </circle>
+  </g>
+
+  <!-- Neural nodes -->
+  <g fill="#0D122B" stroke="#A78BFA" stroke-width="2.5" filter="url(#glow)">
+    <circle cx="120" cy="165" r="15"/>
+    <circle cx="300" cy="90" r="12"/>
+    <circle cx="300" cy="240" r="12"/>
+    <circle cx="470" cy="165" r="19"/>
+    <circle cx="650" cy="90" r="12"/>
+    <circle cx="650" cy="240" r="12"/>
+    <circle cx="850" cy="165" r="15"/>
+  </g>
+
+  <g fill="#7DD3FC">
+    <circle cx="120" cy="165" r="4"/>
+    <circle cx="300" cy="90" r="3"/>
+    <circle cx="300" cy="240" r="3"/>
+    <circle cx="470" cy="165" r="6"/>
+    <circle cx="650" cy="90" r="3"/>
+    <circle cx="650" cy="240" r="3"/>
+    <circle cx="850" cy="165" r="4"/>
+  </g>
+
+  <text x="500" y="305" text-anchor="middle"
+        fill="#A5B4FC" font-family="monospace"
+        font-size="13" letter-spacing="4">
+    DATA  •  LEARN  •  PREDICT  •  EVOLVE
+  </text>
+</svg>
